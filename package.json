@@ -150,7 +150,7 @@
     "rollup": "^2.50.5",
     "stylelint": "^13.13.1",
     "stylelint-config-twbs-bootstrap": "^2.2.0",
-    "terser": "^5.7.0",
+    "terser": "^5.44.1",
     "vnu-jar": "^21.4.9"
   }
 }
